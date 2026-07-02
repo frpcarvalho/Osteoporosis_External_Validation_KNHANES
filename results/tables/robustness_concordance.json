@@ -1,0 +1,10 @@
+{
+  "model_vs_MI_NHANES": 0.118,
+  "model_vs_MI_KNHANES": -0.109,
+  "model_vs_|spearman|_NHANES": 0.1,
+  "model_vs_|spearman|_KNHANES": -0.114,
+  "MI_estabilidade_NH_vs_KN": 0.627,
+  "spearman_estabilidade_NH_vs_KN": 0.492,
+  "total_correlation_NHANES": 4.004,
+  "total_correlation_KNHANES": 4.383
+}

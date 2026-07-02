@@ -1,0 +1,35 @@
+{
+  "frozen (sem recal)": {
+    "AUC": 0.793,
+    "Brier": 0.1414,
+    "slope": 1.256,
+    "intercept": 0.168,
+    "acc": 0.798,
+    "sens": 0.247,
+    "spec": 0.957,
+    "prec": 0.623,
+    "f1": 0.353
+  },
+  "Platt (recal CV)": {
+    "AUC": 0.793,
+    "Brier": 0.1411,
+    "slope": 1.0,
+    "intercept": -0.0,
+    "acc": 0.797,
+    "sens": 0.295,
+    "spec": 0.941,
+    "prec": 0.592,
+    "f1": 0.393
+  },
+  "Isotonica (recal CV)": {
+    "AUC": 0.788,
+    "Brier": 0.1411,
+    "slope": 0.925,
+    "intercept": -0.07,
+    "acc": 0.798,
+    "sens": 0.258,
+    "spec": 0.953,
+    "prec": 0.615,
+    "f1": 0.363
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "WHO_puro": {
+    "op_nhanes": 12.0,
+    "op_knhanes": 22.4,
+    "AUC_nhanes": 0.789,
+    "AUC_knhanes_frozen": 0.793,
+    "knhanes_frozen_05": {
+      "acc": 0.798,
+      "precision": 0.623,
+      "sensitivity": 0.247,
+      "specificity": 0.957,
+      "f1": 0.353,
+      "confusion": [
+        4768,
+        214,
+        1082,
+        354
+      ]
+    },
+    "knhanes_recalibrado": {
+      "acc": 0.695,
+      "precision": 0.405,
+      "sensitivity": 0.776,
+      "specificity": 0.671,
+      "f1": 0.532,
+      "confusion": [
+        3345,
+        1637,
+        321,
+        1115
+      ]
+    },
+    "thr_recal": 0.227
+  },
+  "WHO_antropometrico": {
+    "op_nhanes": 25.6,
+    "op_knhanes": 31.1,
+    "AUC_nhanes": 0.945,
+    "AUC_knhanes_frozen": 0.796,
+    "knhanes_frozen_05": {
+      "acc": 0.652,
+      "precision": 0.469,
+      "sensitivity": 0.898,
+      "specificity": 0.541,
+      "f1": 0.617,
+      "confusion": [
+        2390,
+        2030,
+        203,
+        1795
+      ]
+    },
+    "knhanes_recalibrado": {
+      "acc": 0.701,
+      "precision": 0.513,
+      "sensitivity": 0.792,
+      "specificity": 0.66,
+      "f1": 0.623,
+      "confusion": [
+        2918,
+        1502,
+        415,
+        1583
+      ]
+    },
+    "thr_recal": 0.977
+  }
+}

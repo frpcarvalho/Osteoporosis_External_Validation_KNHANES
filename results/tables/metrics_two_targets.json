@@ -1,0 +1,126 @@
+{
+  "WHO_puro": {
+    "n_nhanes": 7353,
+    "op_nhanes": 12.0,
+    "n_knhanes": 6418,
+    "op_knhanes": 22.4,
+    "AUC_nhanes_interno": 0.791,
+    "AUC_knhanes_frozen": 0.802,
+    "nhanes_interno_at05": {
+      "acc": 0.88,
+      "precision": 0.518,
+      "sensitivity": 0.098,
+      "specificity": 0.987,
+      "f1": 0.165,
+      "confusion": [
+        6386,
+        81,
+        799,
+        87
+      ]
+    },
+    "knhanes_frozen_at05": {
+      "acc": 0.804,
+      "precision": 0.669,
+      "sensitivity": 0.247,
+      "specificity": 0.965,
+      "f1": 0.36,
+      "confusion": [
+        4807,
+        175,
+        1082,
+        354
+      ]
+    },
+    "knhanes_frozen_youdenNHANES": {
+      "acc": 0.458,
+      "precision": 0.288,
+      "sensitivity": 0.968,
+      "specificity": 0.311,
+      "f1": 0.444,
+      "confusion": [
+        1551,
+        3431,
+        46,
+        1390
+      ]
+    },
+    "knhanes_recalibrado": {
+      "acc": 0.651,
+      "precision": 0.377,
+      "sensitivity": 0.856,
+      "specificity": 0.592,
+      "f1": 0.523,
+      "confusion": [
+        2948,
+        2034,
+        207,
+        1229
+      ]
+    },
+    "thr_youden_nhanes": 0.103,
+    "thr_recal_knhanes": 0.192
+  },
+  "WHO_antropometrico": {
+    "n_nhanes": 7353,
+    "op_nhanes": 25.6,
+    "n_knhanes": 6418,
+    "op_knhanes": 31.1,
+    "AUC_nhanes_interno": 0.945,
+    "AUC_knhanes_frozen": 0.792,
+    "nhanes_interno_at05": {
+      "acc": 0.936,
+      "precision": 0.953,
+      "sensitivity": 0.789,
+      "specificity": 0.987,
+      "f1": 0.863,
+      "confusion": [
+        5397,
+        73,
+        397,
+        1486
+      ]
+    },
+    "knhanes_frozen_at05": {
+      "acc": 0.655,
+      "precision": 0.472,
+      "sensitivity": 0.904,
+      "specificity": 0.542,
+      "f1": 0.62,
+      "confusion": [
+        2395,
+        2025,
+        191,
+        1807
+      ]
+    },
+    "knhanes_frozen_youdenNHANES": {
+      "acc": 0.647,
+      "precision": 0.466,
+      "sensitivity": 0.914,
+      "specificity": 0.526,
+      "f1": 0.617,
+      "confusion": [
+        2327,
+        2093,
+        171,
+        1827
+      ]
+    },
+    "knhanes_recalibrado": {
+      "acc": 0.698,
+      "precision": 0.51,
+      "sensitivity": 0.791,
+      "specificity": 0.657,
+      "f1": 0.62,
+      "confusion": [
+        2902,
+        1518,
+        418,
+        1580
+      ]
+    },
+    "thr_youden_nhanes": 0.382,
+    "thr_recal_knhanes": 0.979
+  }
+}

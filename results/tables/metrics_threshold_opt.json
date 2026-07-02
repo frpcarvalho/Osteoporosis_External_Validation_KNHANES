@@ -1,0 +1,33 @@
+{
+  "threshold": 0.098,
+  "nhanes": {
+    "n": 7353,
+    "acc": 0.717,
+    "precision": 0.264,
+    "sens_recall": 0.755,
+    "specificity": 0.712,
+    "f1": 0.392,
+    "roc_auc": 0.795,
+    "confusion": [
+      4606,
+      1861,
+      217,
+      669
+    ]
+  },
+  "knhanes": {
+    "n": 6418,
+    "acc": 0.412,
+    "precision": 0.272,
+    "sens_recall": 0.974,
+    "specificity": 0.25,
+    "f1": 0.426,
+    "roc_auc": 0.787,
+    "confusion": [
+      1246,
+      3736,
+      37,
+      1399
+    ]
+  }
+}
